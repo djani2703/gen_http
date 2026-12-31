@@ -4,4 +4,4 @@
   {vsn, "0.1.0"},
   {registered, []},
   {applications, [kernel, stdlib]},
-  {modules, []}]}.
+  {modules, [gen_http, gen_http_server, gen_http_sup]}]}.
